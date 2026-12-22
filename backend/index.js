@@ -1,3 +1,4 @@
+import "dotenv/config";
 import express from "express";
 import http from "http";
 import { Server } from "socket.io";
@@ -7,7 +8,7 @@ import mongoose from "mongoose";
 import dotenv from "dotenv";
 
 // Load environment variables
-dotenv.config();
+// dotenv.config();
 
 // Route Imports
 import authRouter from "./src/routes/authroutes.js";
