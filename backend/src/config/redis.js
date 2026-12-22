@@ -2,10 +2,10 @@ import { createClient } from 'redis';
 
 const redisClient = createClient({
     username: 'default',
-    password: '14d8rkrYldmNBCP3R8xN9Gez2JGW8bMH',
+    password: 'P5VtQtqgEw4ma1TB84GHnXYz4WCUXeTz',
     socket: {
-        host: 'redis-10632.crce292.ap-south-1-2.ec2.cloud.redislabs.com',
-        port: 10632
+        host: 'redis-12378.c326.us-east-1-3.ec2.cloud.redislabs.com',
+        port: 12378
     }
 });
 export default redisClient;
