@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 // import express from "express";
 // import http from "http";
 // import { Server } from "socket.io";
@@ -136,6 +137,8 @@
 
 // initializeApp();
 // // ho gaya trial??
+=======
+>>>>>>> d985875abdd025fe22df628b3f6d3dac36e55ba7
 import "dotenv/config";
 import express from "express";
 import http from "http";
@@ -143,6 +146,13 @@ import { Server } from "socket.io";
 import cors from "cors";
 import cookieParser from "cookie-parser";
 import mongoose from "mongoose";
+<<<<<<< HEAD
+=======
+import dotenv from "dotenv";
+
+// Load environment variables
+// dotenv.config();
+>>>>>>> d985875abdd025fe22df628b3f6d3dac36e55ba7
 
 // Route Imports
 import authRouter from "./src/routes/authroutes.js";
@@ -284,4 +294,9 @@ const shutdown = async () => {
 process.on("SIGINT", shutdown);
 process.on("SIGTERM", shutdown);
 
+<<<<<<< HEAD
 initializeApp();
+=======
+initializeApp();
+// ho gaya trial??
+>>>>>>> d985875abdd025fe22df628b3f6d3dac36e55ba7
